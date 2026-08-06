@@ -7,9 +7,7 @@
   <a href="#">
     <img src="https://img.shields.io/badge/license-MIT-green?style=for-the-badge&color=22c55e" alt="License">
   </a>
-  <a href="#">
-    <img src="https://img.shields.io/badge/NEP-2020-Compliant-purple?style=for-the-badge&color=a855f7" alt="NEP 2020">
-  </a>
+  
   <a href="#">
     <img src="https://img.shields.io/badge/AI-Powered-orange?style=for-the-badge&color=f97316" alt="AI Powered">
   </a>
